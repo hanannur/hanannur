@@ -11,7 +11,7 @@
 ## 🧠 About Me
 
 - 🎓 I’m a 4th year software Engineering student  
-- 💻 Passionate full-stack developer — building modern, scalable web apps  
+- 💻 Passionate full-stack developer  building modern, scalable web apps  
 - 🌐 Skilled in React, MongoDB, Tailwind CSS, Node.js , PostgreSQL 
 - 🤖 Enthusiastic about AI and web development  
 
