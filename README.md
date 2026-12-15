@@ -43,6 +43,11 @@
 <p align="center">
   <img src="https://streak-stats.vercel.app?user=hanannur&theme=radical&border_radius=10&date_format=M%20j%5B,%20Y%5D" alt="GitHub Streak" />
 </p>
+<p align="center">
+  <a href="https://github.com/hanannur">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hanannur&theme=react-dark&hide_border=true&area=true" width="100%" alt="Hanan's GitHub Contribution Graph" />
+  </a>
+</p>
   
 ### 🏆 Top Languages 
 
